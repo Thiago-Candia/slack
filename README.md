@@ -190,6 +190,6 @@ Nunca se suben al repositorio. Solo se versionan los archivos `.env.example`.
 
 ## Deploy
 
-El server se despliega en Render (`render.yaml`, Docker y PostgreSQL) y el client en Vercel.
+El server se despliega en Render (`render.yaml`, Docker y PostgreSQL) y el client en Netlify.
 
-`client/vercel.json` reescribe todas las rutas a `index.html` para el enrutado del lado del cliente. Define `VITE_URL_API` en el panel de Vercel.
+`client/netlify.toml` define el build y redirige todas las rutas a `index.html` para el enrutado del lado del cliente. Define `VITE_URL_API` en el panel de Netlify.

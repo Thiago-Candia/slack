@@ -1,5 +1,5 @@
 # Render Blueprint: API (Rails, Docker) + PostgreSQL.
-# The client (client/) is deployed on Vercel.
+# The client (client/) is deployed on Netlify (see client/netlify.toml).
 databases:
   - name: slack-db
     plan: free
@@ -30,7 +30,7 @@ services:
         value: "true"
       - key: RAILS_LOG_LEVEL
         value: info
-      # Vercel URL of the client, e.g. https://slack-clone.vercel.app (CORS and email links).
+      # Netlify URL of the client, e.g. https://slack-clone.netlify.app (CORS, Action Cable origin and email links).
       - key: FRONTEND_URL
         sync: false
       # Resend API key for emails.
